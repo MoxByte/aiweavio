@@ -1,137 +1,139 @@
+**English** | [Русский](README.ru.md)
+
 <p align="center">
-  <img src="docs/readme/logo.png" width="88" alt="Логотип AIWeavio">
+  <img src="docs/readme/logo.png" width="88" alt="AIWeavio logo">
 </p>
 
 <h1 align="center">AIWeavio</h1>
 
-<p align="center"><strong>Ваши сценарии - легко запустить - меньше рутины</strong></p>
+<p align="center"><strong>Your workflows — easy to run — less routine</strong></p>
 
 <p align="center">
-  Визуальная автоматизация для Windows и Android с распознаванием экрана и ИИ-помощником.
+  Visual automation for Windows and Android with screen recognition and an AI assistant.
   <br>
-  Превращайте повторяющиеся действия в сценарии — без написания кода.
+  Turn repetitive actions into workflows — without writing code.
 </p>
 
 <p align="center">
-  <a href="#скачать-aiweavio"><strong>Скачать для Windows · .exe</strong></a>
+  <a href="#download-aiweavio"><strong>Download for Windows · .exe</strong></a>
   &nbsp; · &nbsp;
-  <a href="#скачать-aiweavio"><strong>Скачать для Android · .apk</strong></a>
+  <a href="#download-aiweavio"><strong>Download for Android · .apk</strong></a>
   <br><br>
-  <a href="https://aiweavio.com">Сайт</a>
+  <a href="https://aiweavio.com">Website</a>
   &nbsp; · &nbsp;
-  <a href="#возможности">Возможности</a>
+  <a href="#features">Features</a>
   &nbsp; · &nbsp;
-  <a href="https://aiweavio.com/pricing">Тарифы</a>
+  <a href="https://aiweavio.com/pricing">Pricing</a>
 </p>
 
 <p align="center">
-  <img src="docs/readme/hero.svg" width="100%" alt="AIWeavio для Windows и Android: найти изображение, проверить условие и выполнить действие. Иллюстрация принципа работы сценария.">
+  <img src="docs/readme/hero.en.svg" width="100%" alt="AIWeavio for Windows and Android: find an image, check a condition, and perform an action. An illustration of how a workflow works.">
 </p>
 
-## От повторяющихся действий — к готовому сценарию
+## From repetitive actions to a ready-to-run workflow
 
-Открыть приложение. Дождаться загрузки. Найти нужную кнопку. Нажать. Прочитать результат. Повторить.
+Open an app. Wait for it to load. Find the right button. Click it. Read the result. Repeat.
 
-**AIWeavio объединяет эти действия в схему визуальных узлов.** Соединяйте готовые узлы, задавайте условия и запускайте автоматизацию для своих задач. Сценарий может ориентироваться на изображения, текст и найденные объекты, а вы видите его логику целиком.
+**AIWeavio brings these actions together in a graph of visual nodes.** Connect ready-made nodes, define conditions, and run automation for your tasks. A workflow can use images, text, and detected objects to decide what to do, while you can see its entire logic.
 
-На компьютере — работа с окнами, мышью и клавиатурой. На телефоне — касания, свайпы и управление выбранным приложением. В основе обеих версий одна идея: **собрать свою автоматизацию так же наглядно, как нарисовать план действий.**
+On a computer, control windows, the mouse, and the keyboard. On a phone, use taps, swipes, and controls for the selected app. Both versions share one idea: **building your own automation should be as clear as drawing a plan of action.**
 
-## Возможности
+## Features
 
-| Возможность | Что это даёт вам |
+| Feature | What it does for you |
 | :--- | :--- |
-| **Визуальный редактор** | Собирайте действия, условия, циклы и переменные в понятную схему. Начните с нескольких блоков и развивайте сценарий по мере появления новых задач. |
-| **ИИ-помощник** | Опишите задачу своими словами. Помощник объяснит возможности приложения, поможет создать или изменить сценарий и разобраться в его работе. |
-| **Распознавание изображений** | Находите кнопки, значки, цвета и области экрана. Выполняйте действие, когда нужный элемент действительно появился. |
-| **Распознавание текста** | Читайте надписи, числа и значения с экрана. Используйте результат в проверках и следующих шагах. |
-| **Распознавание объектов** | Подключайте модели для поиска нужных объектов. Собирайте изображения, размечайте примеры и готовьте наборы для обучения собственных моделей. |
-| **Image Lab** | Делайте снимки, выделяйте нужные фрагменты и готовьте изображения для распознавания. |
-| **Работа со звуком** | Подготовьте звуковой образец и используйте его распознавание как сигнал для следующего действия. |
-| **Планировщик** | Выстраивайте последовательности запусков, задавайте время и интервалы. Для выполнения расписания оставляйте AIWeavio работающим. |
-| **Логгер** | Запускайте, приостанавливайте и останавливайте сценарий. Просматривайте события и ошибки в журнале, проверяйте результат каждого этапа. |
-| **Оформление под вас** | Выбирайте темы и анимированные фоны. Работайте с интерфейсом на русском или английском языке. |
+| **Visual editor** | Arrange actions, conditions, loops, and variables into a clear graph. Start with a few blocks and extend your workflow as new tasks arise. |
+| **AI assistant** | Describe your task in your own words. The assistant explains what the app can do, helps create or modify a workflow, and helps you understand how it works. |
+| **Image recognition** | Find buttons, icons, colors, and screen regions. Perform an action when the element you need actually appears. |
+| **Text recognition** | Read labels, numbers, and values from the screen. Use the results in conditions and subsequent steps. |
+| **Object recognition** | Use models to find the objects you need. Collect images, label examples, and prepare datasets to train your own models. |
+| **Image Lab** | Take screenshots, select the regions you need, and prepare images for recognition. |
+| **Audio tools** | Prepare a sound sample and use its recognition as a signal for the next action. |
+| **Scheduler** | Arrange sequences of runs, set times and intervals. Keep AIWeavio running for scheduled tasks to execute. |
+| **Logger** | Start, pause, and stop a workflow. Review events and errors in the log and check the result of each stage. |
+| **Personalization** | Choose themes and animated backgrounds. Use the interface in English or Russian. |
 
-## Один подход — на компьютере и телефоне
+## One approach — on your computer and phone
 
 | | Windows | Android |
 | :--- | :--- | :--- |
-| **Установка** | Файл `.exe` | Файл `.apk` |
-| **Управление приложениями** | Мышь, клавиатура и выбор окон | Касания, свайпы и ввод в поддерживаемые поля |
-| **Работа с редактором** | Пространство для больших графов и нескольких сценариев | Сенсорное управление, масштабирование жестами, вертикальный и горизонтальный режимы |
-| **Быстрый контроль** | Горячие клавиши и панель управления | Плавающая панель поверх выбранного приложения |
-| **Дополнительные инструменты** | Запись действий, автоматизация браузера, Sandbox | Мобильные захват экрана, жесты и подготовка сценариев прямо на устройстве |
+| **Installation** | `.exe` file | `.apk` file |
+| **App controls** | Mouse, keyboard, and window selection | Taps, swipes, and input in supported fields |
+| **Editor** | Room for large graphs and multiple workflows | Touch controls, pinch-to-zoom, portrait and landscape layouts |
+| **Quick controls** | Hotkeys and a control panel | A floating panel over the selected app |
+| **Additional tools** | Action recording, browser automation, Sandbox | Mobile screen capture, gestures, and workflow preparation directly on the device |
 
-Файлы сценариев ПК можно импортировать в Android и адаптировать под телефон. Доступность отдельных действий зависит от платформы: выбранные окна и приложения, координаты и способы ввода могут потребовать настройки.
+You can import PC workflow files into Android and adapt them for your phone. Available actions depend on the platform: selected windows and apps, coordinates, and input methods may need adjustment.
 
-## Что вы сможете автоматизировать
+## What you can automate
 
-- **Ежедневную игровую рутину.** Дождаться нужного экрана, найти элемент интерфейса и выполнить повторяющуюся последовательность действий.
-- **Реакцию на изменение.** Прочитать число или надпись и выбрать дальнейшее действие по результату проверки.
-- **Работу с формами и страницами.** В Windows — открыть страницу, найти элементы и пройти нужные шаги в браузере.
-- **Проверку интерфейса.** Воспроизвести последовательность действий и убедиться, что ожидаемый текст или изображение появились.
-- **Действия по расписанию.** Запускать подготовленные сценарии в нужной последовательности и с выбранными интервалами.
+- **Daily gaming routines.** Wait for the right screen, find an interface element, and perform a repetitive sequence of actions.
+- **Responses to changes.** Read a number or label and choose the next action based on a condition.
+- **Forms and web pages.** On Windows, open a page, find elements, and complete the required steps in the browser.
+- **Interface checks.** Replay a sequence of actions and verify that the expected text or image appears.
+- **Scheduled actions.** Run prepared workflows in the required order and at selected intervals.
 
-Начните с одной задачи. Добавляйте новые условия и действия, когда они понадобятся.
+Start with one task. Add conditions and actions as you need them.
 
-## Больше инструментов в одном пространстве
+## More tools in one workspace
 
-**Запись действий · Windows** — запишите последовательность действий мыши и клавиатуры, затем доработайте её в редакторе: добавьте ожидания, проверки и ветвления.
+**Action recording · Windows** — record a sequence of mouse and keyboard actions, then refine it in the editor by adding waits, checks, and branches.
 
-**Sandbox · Windows** — создавайте отдельные виртуальные рабочие среды и управляйте ими из приложения. Требуются поддержка виртуализации и соответствующая настройка Windows.
+**Sandbox · Windows** — create separate virtual workspaces and control them from the app. Requires virtualization support and the appropriate Windows configuration.
 
-**MultiBox** — организуйте работу с несколькими экземплярами приложений. На Android функция экспериментальная: совместимость зависит от приложения, связь копий с выполнением сценариев пока недоступна.
+**MultiBox** — organize multiple instances of apps. On Android, this feature is experimental: compatibility depends on the app, and connecting cloned instances to workflow execution is not yet available.
 
-**PingLess** — выбирайте игровой маршрут и сервер подключения. Результат зависит от вашей сети, выбранного маршрута и игрового сервера.
+**PingLess** — choose a gaming route and connection server. Results depend on your network, the selected route, and the game server.
 
-**Инструменты памяти** — исследуйте значения процессов и снимки памяти. На Android чтение памяти работающих процессов требует root-доступа; основные сценарии с касаниями и распознаванием работают без root.
+**Memory tools** — inspect process values and memory dumps. On Android, reading the memory of running processes requires root access; basic workflows with taps and recognition work without root.
 
-Доступ к отдельным инструментам, ИИ-функциям и расширенным режимам зависит от платформы и тарифа. Актуальные условия — на [странице тарифов](https://aiweavio.com/pricing).
+Access to individual tools, AI features, and advanced modes depends on the platform and plan. See the [pricing page](https://aiweavio.com/pricing) for current terms.
 
-## Скачать AIWeavio
+## Download AIWeavio
 
-Выберите версию для своего устройства на [официальной странице загрузки](https://aiweavio.com/download).
+Choose the version for your device on the [official download page](https://aiweavio.com/download).
 
-| Платформа | Формат | Загрузка |
+| Platform | Format | Download |
 | :--- | :--- | :--- |
-| **Windows** | `.exe` | [Открыть страницу загрузки](https://aiweavio.com/download) |
-| **Android 14 и новее** | `.apk` | [Открыть страницу загрузки](https://aiweavio.com/download) |
+| **Windows** | `.exe` | [Open the download page](https://aiweavio.com/download) |
+| **Android 14 and later** | `.apk` | [Open the download page](https://aiweavio.com/download) |
 
-## От идеи до запуска
+## From idea to first run
 
-1. **Установите AIWeavio и войдите в аккаунт.** Выберите `.exe` для компьютера или `.apk` для телефона.
-2. **Создайте сценарий и выберите приложение.** Соберите первые блоки вручную или обратитесь к ИИ-помощнику.
-3. **Добавьте ориентиры.** Укажите изображение, текст или объект, который должен найти сценарий. На Android включите службу AIWeavio Modern для действий и плавающей панели, разрешите захват экрана для распознавания.
-4. **Запустите и проверьте результат.** Начните с одного поиска и одного действия, затем добавляйте условия и повторы. Сохраните готовый сценарий для следующих запусков.
+1. **Install AIWeavio and sign in.** Choose `.exe` for your computer or `.apk` for your phone.
+2. **Create a workflow and select an app.** Assemble your first blocks manually or ask the AI assistant for help.
+3. **Add recognition targets.** Specify the image, text, or object the workflow should find. On Android, enable the AIWeavio Modern service for actions and the floating panel, and allow screen capture for recognition.
+4. **Run and check the result.** Start with one search and one action, then add conditions and repetitions. Save the finished workflow for future runs.
 
 <details>
-<summary><strong>Частые вопросы</strong></summary>
+<summary><strong>Frequently asked questions</strong></summary>
 
-### Нужно ли уметь программировать?
+### Do I need programming skills?
 
-Нет. Сценарий собирается из готовых блоков. Чтобы начать, достаточно понимать последовательность действий и условия перехода между ними.
+No. Workflows are assembled from ready-made blocks. To get started, you only need to understand the sequence of actions and the conditions for moving between them.
 
-### Есть ли бесплатный тариф?
+### Is there a free plan?
 
-Да. Для знакомства и базовых задач доступен бесплатный тариф. Возможности, лимиты и условия расширенных функций указаны на [сайте](https://aiweavio.com/pricing).
+Yes. A free plan is available for getting started and basic tasks. Features, limits, and terms for advanced functionality are listed on the [website](https://aiweavio.com/pricing).
 
-### Одинаковы ли возможности Windows и Android?
+### Do Windows and Android have the same features?
 
-Обе версии используют визуальные сценарии, распознавание и ИИ-помощника. Инструменты управления адаптированы под устройство; отдельные функции доступны только на одной платформе. Импорт сценария с ПК может потребовать доработки перед запуском на телефоне.
+Both versions use visual workflows, recognition, and an AI assistant. Controls are adapted to the device, and some features are available on only one platform. A workflow imported from a PC may need adjustments before it can run on a phone.
 
-### Подходит ли любое приложение?
+### Does it work with every app?
 
-Совместимость захвата и ввода зависит от целевого приложения и ограничений системы. На Android сценарии с жестами и захватом работают с видимым приложением; защищённые экраны и отдельные поля ввода могут быть недоступны.
+Screen capture and input compatibility depend on the target app and system restrictions. On Android, workflows using gestures and screen capture work with the visible app; protected screens and some input fields may be inaccessible.
 
 </details>
 
 ---
 
 <p align="center">
-  <strong>Соберите один раз. Используйте снова.</strong>
+  <strong>Build once. Use again.</strong>
   <br>
-  На компьютере. На телефоне. Для ваших задач.
+  On your computer. On your phone. For your tasks.
   <br><br>
-  <a href="#скачать-aiweavio">Выбрать .exe или .apk</a>
+  <a href="#download-aiweavio">Choose .exe or .apk</a>
   &nbsp; · &nbsp;
-  <a href="https://aiweavio.com">Познакомиться с AIWeavio</a>
+  <a href="https://aiweavio.com">Discover AIWeavio</a>
 </p>
